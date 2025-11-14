@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f5f7fa;
+            color: #333;
+        }
+        header {
+            background: #4a4aff;
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 48px;
+        }
+        header p {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+        section {
+            max-width: 1000px;
+            margin: 40px auto;
+            padding: 20px;
+        }
+        h2 {
+            color: #4a4aff;
+            border-left: 5px solid #4a4aff;
+            padding-left: 10px;
+        }
+        .skills, .projects {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .skill-box, .project-box {
+            background: white;
+            border-radius: 8px;
+            padding: 20px;
+            width: calc(33% - 20px);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        .project-box h3 {
+            margin-top: 0;
+        }
+        footer {
+            text-align: center;
+            background: #333;
+            color: white;
+            padding: 20px 0;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header -->
+    <header>
+        <h1>Sandeep DK</h1>
+        <p>I'm an engineering student</p>
+    </header>
+
+    <!-- About Section -->
+    <section>
+        <h2>About Me</h2>
+        <p>
+             I'm a software engineer student at GNDEC BIDAR
+        </p>
+    </section>
+
+    <!-- Skills Section -->
+    <section>
+        <h2>Skills</h2>
+        <div class="skills">
+            <div class="skill-box">HTML</div>
+            <div class="skill-box">CSS</div>
+            <div class="skill-box">JavaScript</div>
+            <div class="skill-box">Python</div>
+            <div class="skill-box">UI/UX Design</div>
+            <div class="skill-box">More…</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section>
+        <h2>Projects</h2>
+        <div class="projects">
+            <div class="project-box">
+                <h3>dorm link</h3>
+                <p>Connecting hostel </p>
+            </div>
+
+            <div class="project-box">
+                <h3>Arithmatic calculator</h3>
+                <p>Simple calculator using +,-,x,/</p>
+            </div>
+
+            
+    </section>
+
+    <!-- Contact Section -->
+    <section>
+        <h2>Contact</h2>
+        <p>Email: sandeep@gmail.com</p>
+        <p>GitHub: github.com/yourusername</p>
+        <p>LinkedIn: linkedin.com/in/yourprofile</p>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        © 2025 SANDEEP DK — All Rights Reserved
+    </footer>
+
+</body>
+</html>
